@@ -26,3 +26,4 @@ else:
 "google" is not a palindrome.
 ```
 ## Result
+write a Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions is successfully completed
